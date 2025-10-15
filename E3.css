@@ -1,0 +1,41 @@
+.contenedor-bus{
+border: 1px solid black;
+width: 350px;
+}
+.cabecera{
+    height: 150px;
+    width: 75%;
+    background: #ff0;
+    display: flex;
+    align-items: center;
+}
+.ventana{
+    background: #000;
+    height: 60%;
+    width: 25%;
+    margin: 10px;
+}
+.cuerpo{
+    height: 150px;
+    width: 96%;
+    background: #ff0 ;
+    padding-top: 15px;
+}
+.linea{
+    width: 76%;
+    background: #000;
+    height: 16%;
+    margin-top: 15px;
+}
+.ruedas{
+    height: 75px;
+    width: 95%;
+    justify-content: space-between;
+    margin-top: -20px;
+}
+.llantas{
+    border: 10px solid black;
+    border-radius: 50%;
+    width: 22%;
+    margin-top: -20px 35px;
+}

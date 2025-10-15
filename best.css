@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.contenedor{
+    margin:0 auto ;
+    padding: 15px 0;
+    width: 80%;
+    height: 85vh;
+    background: url(arbol.jpg);
+    background-size: 100% 100%;
+}
+.cabecera{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 150px;
+}
+
+.content-menu{
+    width: 55%;
+}
+.menu{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    align-items: center;
+    flex-wrap: wrap;
+    
+.item-menu{
+    color: whitesmoke;
+    font-size: 0.8rem;
+    font-family: Verdana;
+    padding: 15px 10px;
+    background: violet;
+    margin: 0 12px;
+}
+}
+.item-menu:hover{
+   background: mediumspringgreen;
+}
+.content-info{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 50%;
+    
+}
+.slogan{
+    padding: 25px 15px;
+    background: rgb(0, 0, 0, .4);
+    color: rgb(29, 240, 255);
+}
+.titulo{
+    font-family: 'Roboto';
+    font-size: 2.6em;
+    color: rgb(161, 127, 255);
+}
+.p1{
+    font-size: 2.1em;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 6px;
+}
+.p2{
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: justify;
+    font-size: 1.2em;
+}
+.formulario{
+    color: green;
+    text-decoration: none;
+    background: purple;
+    padding: 14px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px blue,0 0 10px blue,0 0 10px blue,0 0 10px blue,0 0 10px blue,0 0 10px blue;
+}

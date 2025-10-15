@@ -1,0 +1,16 @@
+.rojo{
+    height: 300px;
+    width: 175px;
+    background-color: red;
+    position: absolute;
+    top: opx;
+    left: 350px;
+}
+.azul{
+    height: 300px;
+    width: 170px;
+    background-color:blue;
+    position: relative;
+    top: 0px;
+    left: 8px;
+}

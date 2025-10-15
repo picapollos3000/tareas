@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #d32f2f;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+header nav ul li {
+  margin: 0 10px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.hero {
+  background: #b71c1c;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.hero button a {
+  color: #b71c1c;
+  text-decoration: none;
+}
+
+.menu, .nosotros, .galeria, .contacto {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.menu h2, .nosotros h2, .galeria h2, .contacto h2 {
+  margin-bottom: 20px;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.feature {
+  background-color: #ffccbc;
+  padding: 15px;
+  margin: 10px;
+  width: 45%;
+  min-width: 250px;
+  border-radius: 5px;
+}
+
+.galeria .imagenes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.galeria .imagenes img {
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contacto form input, 
+.contacto form textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.contacto form button {
+  padding: 10px 20px;
+  background-color: #d32f2f;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #d32f2f;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}

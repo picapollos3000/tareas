@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.caja1{
+    background: #000;
+    width: 60vw;
+    height: 40vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    border-radius: 20px;
+}
+.punto{
+    background: purple;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+.punto3{
+    background: blue;
+    align-self: center;
+}
+.punto4{
+    align-self: start;
+}

@@ -1,0 +1,203 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+    color: #000;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px black;
+    animation: slideIn 1s ease-in-out;
+}
+
+/* Back link */
+.back-link {
+    display: block;
+    font-size: 1.5em;
+    margin-bottom: 50px;
+    color: #9933cc;
+    text-decoration: none;
+    position: relative;
+    animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+.back-link:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+/* Product title */
+.product-title {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #000;
+    animation: bounceIn 1s ease-in-out;
+}
+
+/* Product details */
+.product-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Product image */
+.product-image {
+    max-width: 50%;
+    height: 400px;
+    border: 2px solid #9933cc;
+    border-radius: 10px;
+    animation: rotateIn 1s ease-in-out;
+}
+
+.info {
+    width: 50%;
+}
+
+/* Description and price */
+.description, .price {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 20px;
+    animation: popIn 1s ease-in-out;
+}
+
+.description {
+    border: 2px solid rgb(11, 211, 194);
+}
+
+.price {
+    font-size: 1.8em;
+    border: 2px solid brown;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.add-to-cart, .cancel {
+    padding: 10px 20px;
+    border: 2px none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1em;
+    transform: scale(1);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.add-to-cart {
+    background-color: #9933cc;
+    color: white;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.add-to-cart:hover {
+    background-color: #7a28a4;
+    transform: scale(1.1);
+}
+
+.cancel {
+    background-color: #e0e0e0;
+    color: #000;
+    animation: shake 1s ease-in-out;
+}
+
+.cancel:hover {
+    background-color: #67dbff;
+    transform: scale(1.1);
+}
+
+/* Keyframes for animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #9933cc, 0 0 20px #9933cc, 0 0 30px #9933cc;
+    }
+    to {
+        text-shadow: 0 0 20px #7a28a4, 0 0 30px #7a28a4, 0 0 40px #7a28a4;
+    }
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.3);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes rotateIn {
+    from {
+        transform: rotate(-360deg);
+    }
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-5px);
+    }
+    75% {
+        transform: translateX(5px);
+    }
+}

@@ -1,0 +1,203 @@
+/*AJUSTES PRINCIPALES Y ESTABLECIDOS PARA ELEMENTOS SIN CLASES ESPECIFICAS*/
+*{
+    font-family: Georgia, Times, 'Times New Roman', serif, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #7d3df496;
+}
+a {
+    text-shadow: #2a0175;
+    text-decoration: none;
+}
+a:hover {
+    transform: scale(1.05);
+}
+h1{
+    color: #333333;
+    margin: 0;
+    font-size: 2em;
+    letter-spacing: 0.2em;
+    text-shadow: #710175, #710175, #710175, #710175;
+    animation: textPop 1s ease-in-out;
+}
+h2 {
+    color: #333333;
+    font-size: 3em;
+    margin-top: 40px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+/*AJUSTES DE ENCABEZADO*/
+header {
+    color: black;
+    padding: 10px 0;
+    text-align: center;
+    animation: slideDown 1s ease;
+}
+
+header h1{
+    margin: 10px;
+    font-size: 2.5em;
+}
+
+
+/*BOTON DE ENCABEZADO*/
+header button{
+    width: 200px;
+    margin: 10px;
+    padding: 10px;
+    font-size: 1.5em;
+    background: #795548;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+header button a{
+    color: #ffffff;
+}
+header button:hover{
+    transform: scale(1.1);
+}
+
+/*TODO EL ESPACIO DISPONIBLE DE CAJAS*/
+main {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+/*CONTENEDOR PRINCIPAL*/
+.grid {
+    width: 100%;
+    display: grid;
+    padding: 10px;
+    grid-template-columns: repeat(auto-fit, 30%);
+    grid-gap: 5%;
+}
+
+/*CONTENEDOR DE BOTONES DE DETALLES*/
+.contenedor .boton-detalles{
+    width: 70%;
+    padding: 10px 10px;
+}
+
+.boton-detalles{
+    background-color: #795548;   
+    border-radius: 20px;
+    border: none;
+    transition: all 0.4s ease;
+}
+
+.boton-detalles:hover{
+    transform: scale(0.9);
+}
+.boton-detalles a{
+    text-decoration: none;
+    color: white;
+}
+
+
+/*AJUSTES DEL CONTENIDO DE CADA CELDA*/
+.product {
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 20px 0;
+    transition: transform 0.3s;
+}
+.product:hover {
+    transform: scale(1.02);
+}
+.product img {
+    width: 125px;
+    height: 125px;
+    margin-right: 20px;
+    transition: transform 0.3s;
+}
+.product img:hover {
+    transform: rotate(5deg);
+}
+.product p {
+    font-size: 1.2em;
+}
+
+/*CONTENEDOR DE EL CUADRO DE COLORES DISPONIBLES Y SUS AJUSTES*/
+.contenedor-secundario{
+    margin: 10px;
+    width: 50%;
+    border: 1px solid #009688;
+}
+.contenedor-secundario ul{
+    list-style: none;
+}
+.contenedor-secundario li{
+    padding: 10px;
+    font-size: 2em;
+}
+.color1:hover{
+    color: #fff;
+    background-color: red;
+}
+.color2:hover{
+    color: #fff;
+    background-color: fuchsia ;
+}
+.color3:hover{
+    color: #fff;
+    background-color: #ff0080;
+}
+.color4:hover{
+    color: #fff;
+    background-color: #E369C4;
+}
+.color5:hover{
+    background-color: #fff ;
+}
+
+
+.a{
+    list-style: none;
+    margin: 10px;
+}
+
+.a li{
+    font-size: 1.5em;
+    padding: 5px;
+}
+
+.e{
+    margin: 10px;
+    list-style: none;
+}
+
+ li{
+    font-size: 1.4em;
+    padding: 5px;
+}
+
+
+/*PIE DE PAGINA*/
+footer {
+    text-align: center;
+    padding: 10px 0;
+    animation: fadeIn 1.5s ease-in;
+    font-size: 2em;
+}
+
+
+/* ANIMACIONES */
+@keyframes textPop {
+    0% {transform: scale(0); opacity: 0;}
+    100% {transform: scale(1); opacity: 1;}
+}
+@keyframes slideDown {
+    from {transform: translateY(-100%);}
+    to {transform: translateY(0);}
+}
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}

@@ -1,0 +1,83 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    background: url(Ocean\ Moonlight.jpg);
+ 
+}
+#modaldialog{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+     flex-direction: column;
+     position: absolute;
+     left: -100%;
+}
+
+
+section{
+    height: 40%;
+    width: 60%;
+    background: linear-gradient(to top, blue,purple);
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+   
+}
+
+article{
+    height: 25%;
+    width: 30%;
+}
+.form{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    padding: 20px;
+    border: none;
+    font-size: 1.2em;
+    background: transparent;
+    color: antiquewhite;
+    border-radius: 20px;
+}
+button{
+    padding: 20px;
+    background: darkblue;
+    color: pink;
+    font-weight: bold;
+    border: none;
+    margin: 5px 15px;
+    font-size: 1.5em;
+    border-radius: 20px;
+}
+button:hover{
+      background-color: darkolivegreen;
+
+}
+.mostrar{
+    font-size: 2.5em;
+    text-decoration: none;
+    color: aqua;
+    font-weight: bolder;
+}
+.mostrar:target {
+    pointer-events: auto;
+    left: 50%;
+    pointer-events: translate;
+}
+.mostrar>div{
+    left: 50%;
+}

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INSTANLY EXPRESS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+:root {
+    --font-color: #ffd79a;
+    --hover-color: #5e6695;
+    --trans-03: all 0.3s ease;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    background-color:#444 ;
+    display: flex;
+    align-items: center;
+    padding: 0 1.5rem;
+    height: 90px;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo a {
+    color: var(--font-color);
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    color: var(--font-color);
+    cursor: pointer;
+}
+
+.links ul {
+    display: flex;
+    list-style: none;
+}
+
+.links ul li {
+    position: relative;
+}
+
+.links ul li a {
+    display: flex;
+    align-items: center;
+    color: var(--font-color);
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 1rem;
+    white-space: nowrap;
+    transition: var(--trans-03);
+}
+
+.links > ul > li > a:hover {
+    border-radius: 5px;
+    color: var(--hover-color);
+    box-shadow: 0 0 5px var(--hover-color);
+}
+
+.links ul li a i {
+    margin-left: 10px;
+}
+
+.parent-menu ul , .child-menu ul, .grandchild-menu ul {
+    display: none;
+    position: absolute;
+    background-color: #444;
+    flex-direction: column;
+    width: max-content;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+}
+
+.parent-menu:hover > ul, .child-menu:hover > ul, .grandchild-menu:hover > ul {
+    display: flex;
+}
+
+
+.parent-menu ul li a:hover, .child-menu ul li a:hover, .grandchild-menu ul li a:hover {
+    color: var(--hover-color);
+}
+
+@media screen and (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .links {
+        display: none;
+        width: 100%;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        background-color: #444;
+        flex-direction: column;
+    }
+    
+    .links.active {
+        display: flex;
+    }
+    
+    .links ul {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .links ul li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .links ul li a {
+        display: block;
+        width: 100%;
+        padding: 15px;
+    }
+    
+    .parent-menu ul, .child-menu ul, .grandchild-menu ul {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        background-color: #555;
+    }
+    
+    .parent-menu:hover > ul, .child-menu:hover > ul, .grandchild-menu:hover > ul {
+        display: block;
+    }
+}
+
+.busca-dor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    background-color: #ffd79a;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border-radius: 50px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+    transition: all 0.5s ease;
+}
+
+.busca-dor input{
+    height: 100%;
+    width: 90%;
+    border: none;
+    outline: black;
+    font-size: 16px;
+    font-weight: 350px;
+    background-color: transparent;
+    color: #5e6695;
+}  
+        
+.busca-dor:hover{
+    box-shadow: 0 0 50px var(--hover-color);
+    width: 360px;
+    background: #333;
+
+}
+
+button{
+    margin: 15px;
+    font-weight: 700;
+    color: #1b3039;
+    padding: 22px 25px;
+    background: #ffd79a;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: var(--hover-color);
+    color:white;
+}
+
+main{
+    width: 100%;
+    height: 100% auto;
+    display: flex;
+    margin: 30px  0;
+}
+
+.izquierda{
+    margin: 30px;
+    width: 60%;
+    height: 100% auto;
+    align-items: center;
+    background-color: #333333c5;
+    border-radius: 30px;
+    padding: 30px;
+}
+
+.izquierda span{
+    font-size: 1.8em;
+}
+
+.izquierda .span2{
+    padding: 10px;
+    font-size: 1.3em;
+    color: #ffd79a;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">INSTANLY EXPRESS<i class="fa-solid fa-truck-fast"></i></a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="links">
+                <ul>
+                    <li class="busca-dor">
+                        <input type="text" placeholder="Search">
+                        <i class="fas fa-search"></i>
+                    </li>
+                    <li><a href="index.html">INICIO</i></a></li>
+                    <li class="parent-menu">
+                        <a href="#">SERVICIOS<i class="fa-solid fa-angle-down"></i></a>
+                        <ul>
+                            <li><a href="/ROSAS/HTML/catalogo-rosas.html">ROSAS<i class="fa-solid fa-store"></i></a></li>
+                            <li><a href="/MAYOREO/DESECHABLES/HTML/catalogo-mayoreo.html">MAYOREO<i class="fa-solid fa-truck"></i></a></li>
+                            <li><a href="/MUSH CAFE/HTML/mushu-catalogo.html">MUSH CAFE<i class="fa-solid fa-mug-saucer"></i></a></li>
+                            <li><a href="/DINO/HTML/catalogo.3.html">MULTIMEDIA<i class="fa-solid fa-film"></i></a></li>
+                        </ul> 
+                    </li>
+                    <li><a href="comentarios.html">COMENTARIOS<i class="fa-solid fa-comment"></i></a></li>
+                    <li><a href="formulario.html">PERFIL<i class="fa-solid fa-circle-user"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="izquierda">
+            <span><h1>SOBRE NOSOTROS</h1></span>
+            <span class="span2">Lorem ipsum dolor sit amet.
+                Lorem ipsum dolor sit amet consectetur adipisicing
+                elit. Voluptatum molestiae sapiente laudantium temporibus
+                officia mollitia, est quo incidunt architecto at sequi reprehenderit
+                ipsam ad sed sint consequuntur libero perspiciatis distinctio!
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deleniti,
+                 delectus numquam. Totam earum quae inventore est. Ipsa placeat incidunt
+                  ullam cum pariatur tenetur eius quidem nobis praesentium ea, enim,
+                   deserunt obcaecati? Hic fuga, tempora dolores rerum impedit expedita,
+                    non ea itaque veniam, ad necessitatibus tenetur repellendus facere. Quidem, neque doloremque!
+                </span>
+        </section>
+    </main>
+
+
+
+
+    <script>
+        document.querySelector(".menu-toggle").addEventListener("click", function() {
+    document.querySelector(".links").classList.toggle("active");
+});
+    </script>
+</body>
+</html>

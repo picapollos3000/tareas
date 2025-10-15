@@ -1,0 +1,249 @@
+/* Body Styles */
+body {
+    font-family: Georgia, Times, 'Times New Roman', serif, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+    background-color: #795548b0;
+    animation: fadeIn 1s ease-in-out; 
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Header Styles */
+header {
+    background-color: #795548e7;
+    padding: 20px 0;
+    text-align: center;
+    justify-content: space-evenly;
+    animation: slideDown 1s ease;
+}
+
+/* Slide Down Animation */
+@keyframes slideDown {
+    from {transform: translateY(-100%);}
+    to {transform: translateY(0);}
+}
+header div {
+    max-width: 10%;
+}
+
+nav a{
+    text-decoration: none;
+    color: #333;
+}
+
+button{
+    border: 2px solid;
+    margin: 15px;
+    width: 150px;
+    font-size: 2em;
+    color: #333333;
+    padding: 22px 25px;
+    background: linear-gradient(45deg,#795548,white);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    transform: scale(1.1);
+    background-color:#5ed36d;
+    color:white;
+}
+
+.logo {
+    justify-content: start;
+    max-width: 15%;
+    animation: bounce 1s ease-in-out infinite alternate; /* Added bounce animation */
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-5px); }
+}
+
+.texto-superior {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 2.5em;
+    color: #9933cc;
+    text-decoration: none;
+    transition: color 0.3s ease; /* Color transition on hover */
+}
+
+.texto-superior:hover {
+    color: #711177; /* Darker shade on hover */
+}
+
+hr {
+    border: none;
+    height: 4px;
+    background-color: #9933cc;
+    width: 100%;
+    margin: 20px 0;
+}
+
+h1 {
+    margin: 0;
+    font-size: 4em;
+    letter-spacing: 0.2em;
+    text-shadow: #710175, #710175, #710175, #710175;
+    animation: textPop 1s ease-in-out;
+}
+
+span{
+    font-size: 2em;
+}
+
+/* Text Pop Animation */
+@keyframes textPop {
+    0% {transform: scale(0); opacity: 0;}
+    100% {transform: scale(1); opacity: 1;}
+}
+
+a {
+    text-shadow: #710175;
+    transition: transform 0.2s; /* Added transform on hover */
+}
+
+a:hover {
+    transform: scale(1.05); /* Scale effect on hover */
+}
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    color: #333;
+    font-size: 3em;
+    margin-top: 40px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* Grid Styles */
+.grid {
+    width: 100%;
+    display: grid;
+    padding: 10px;
+    grid-template-columns: repeat(auto-fit, 30%);
+    grid-gap: 5%;
+}
+
+/* Product Styles */
+.product {
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 20px 0;
+    transition: transform 0.3s; /* Added transform transition */
+}
+
+.product:hover {
+    transform: scale(1.02); /* Scale effect on hover */
+}
+
+.product img {
+    width: 100px;
+    height: 100px;
+    margin-right: 20px;
+    transition: transform 0.3s; /* Added transform transition */
+}
+
+.product img:hover {
+    transform: rotate(5deg); /* Rotate effect on hover */
+}
+
+.product p {
+    font-size: 1.5em;
+    margin: 0;
+}
+
+.product span {
+    color: #FF69B4;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #FFB6C1;
+    color: black;
+    padding: 10px;
+    margin: 5px 0;
+    transition: background 0.3s; /* Added background transition */
+}
+
+ul li:hover {
+    background: #ff99cc; /* Change background color on hover */
+}
+
+footer{
+    background-color: #795548b0;
+    color: #333333;
+    text-align: center;
+    padding: 10px 0;
+    animation: fadeIn 1.5s ease-in; /* Fade in effect for footer */
+}
+
+footer p {
+    margin: 0;
+    font-size: 1em;
+}
+
+/* Bounce In Animation */
+@keyframes bounceIn {
+    0% { transform: scale(0); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Estilos para los botones de "DETALLES" */
+.detalles-link p {
+    background-color: #8B4513; /* Color café */
+    color: #ffffff;
+    padding: 9px;
+    text-align: center;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.5s ease, transform 0.5s ease; /* Transiciones para fondo y tamaño */
+    cursor: pointer; /* Cambia el cursor cuando pasas sobre el botón */
+}
+
+/* Efecto al pasar el cursor (hover) */
+.detalles-link p:hover {
+    background-color: #A0522D; /* Un tono más claro de café */
+    transform: scale(1.1); /* Aumenta el tamaño del botón ligeramente */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2); /* Sombra para dar efecto de elevación */
+}
+
+/* Efecto cuando se presiona el botón (click) */
+.detalles-link p:active {
+    transform: scale(0.80); /* Reduce el tamaño del botón cuando se hace clic */
+    background-color: #6F4E37; /* Un tono más oscuro de café */
+    transition: transform 0.9s ease; /* Animación más rápida para dar respuesta inmediata */
+}
+
+/* Animación al abrir el enlace (después de hacer clic) */
+.detalles-link p:focus {
+    animation: bounceOpen 0.9s ease forwards; /* Añade una animación de rebote al abrir el enlace */
+}
+
+/* Animación de rebote al abrir */
+@keyframes bounceOpen {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.detalles-link p span {
+    color: white; /* Color del texto dentro del botón */
+}
+
